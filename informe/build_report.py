@@ -203,7 +203,7 @@ La diferencia entre ambas es la ganancia que puede obtener un modelo que mezcle 
 
 <div class="salto">
 <h2>Anexo A. Reproducibilidad</h2>
-<p>El código fuente se entrega en el repositorio <i>tsmixer-mcc224</i>, cuyo documento principal es el notebook <code>notebooks/TSMixer_feature_mixing.ipynb</code>. El archivo <code>README.md</code> describe la instalación y la ejecución; el experimento completo también puede lanzarse con <code>python scripts/run_experiments.py --extensions</code>. Todas las corridas usan semillas fijas y algoritmos deterministas de PyTorch, y una reejecución desde cero reprodujo exactamente las métricas de las 44 corridas principales. Cada corrida se guarda en <code>results/runs/</code> con su configuración, métricas, curvas de entrenamiento y error por horizonte.</p>
+<p>El código fuente está disponible en el repositorio <i>https://github.com/hsancheza90-art/tsmixer-mcc224</i>, cuyo documento principal es el notebook <code>notebooks/TSMixer_feature_mixing.ipynb</code>. El archivo <code>README.md</code> describe la instalación y la ejecución; el experimento completo también puede lanzarse con <code>python scripts/run_experiments.py --extensions</code>. Todas las corridas usan semillas fijas y algoritmos deterministas de PyTorch, y una reejecución desde cero reprodujo exactamente las métricas de las 44 corridas principales. Cada corrida se guarda en <code>results/runs/</code> con su configuración, métricas, curvas de entrenamiento y error por horizonte.</p>
 
 <p class="caption"><b>Tabla A1.</b> Entorno computacional e hiperparámetros seleccionados en validación (semilla 0).</p>
 <table>
