@@ -1,0 +1,14 @@
+# Entorno
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Datos descargados (se obtienen automáticamente; ver data/README.md)
+data/*.csv
+
+# Sistema
+.DS_Store
+Thumbs.db
+informe/informe.html
+*.egg-info/

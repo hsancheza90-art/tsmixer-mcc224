@@ -1,0 +1,12 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tsmixer-mcc"
+version = "1.0.0"
+description = "Trabajo final MCC224 (UNI): evaluación controlada del feature-mixing de TSMixer"
+requires-python = ">=3.10"
+
+[tool.setuptools.packages.find]
+where = ["src"]
